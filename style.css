@@ -1,0 +1,160 @@
+body {
+    margin: 0;
+    display: flex;
+    font-family: 'Roboto', sans-serif;
+    flex-direction: column;
+}
+
+.hero, .header, .footer{    
+    display: flex;
+    background-color: #1f2937;
+    font-size: 18px;
+    color: #e5e7eb;
+}
+
+.logo {
+    font-size: 24px;
+    color: #f9faf8;
+    font-weight: bold;
+}
+
+.header {
+    color: white;
+    padding: 16px;
+    justify-content: space-around;
+    align-items: center;
+}
+
+ul {
+    list-style-type: none;
+    display: flex;
+    gap: 8px;
+    margin: 0;
+    padding: 0;
+    gap: 16px;
+}
+
+a {
+    text-decoration: none;
+    color: #e5e7eb;
+}
+
+.hero{
+    flex-shrink: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 2em;
+    padding: 5em;
+}
+
+.hero-left {
+    width: 450px;
+}
+
+.hero-main {
+    font-size: 48px;
+    color: #f9faf8;
+    font-weight: 900;
+}
+
+button {
+    background-color: #3882f6;
+    color: #e5e7eb;
+    padding: 8px 32px;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 10px;
+    flex-shrink: 0;
+}
+
+.hero-button {
+    border: 10px;
+}
+
+.hero-img {
+    height: 300px;
+    object-fit: cover;
+}
+
+img {
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.info {
+    margin: 8em;
+}
+
+.info-header {
+    font-size: 36px;
+    color: #1f2937;
+    font-weight: 900;
+    text-align: center;
+    margin-bottom: 1em;
+}
+
+.items {
+    display: flex;
+    gap: 52px;
+    justify-content: center;
+    text-align: center;
+    margin: 1em;
+    flex-wrap: wrap;
+}
+
+.container {
+    max-width: 200px;
+}
+
+.quote {
+    display: flex;
+    background-color: #e5e7eb;
+    justify-content: center;
+    flex-direction: column;
+    padding: 8em 8em;
+    align-items: center; /* Centers the flex content area */
+}
+
+.quote-text {
+    font-style: italic;
+    font-size: 36px;
+    color: #1f2937;
+    font-weight: 300;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.name {
+    font-size: 24px;
+    font-weight: bold;
+    width: 100%;
+    max-width: 800px; /* Matches the width of the quote text */
+    margin: 1em auto 0 auto; /* Gives it some top spacing and centers the bounding box */
+    text-align: end; /* Aligns the text to the right edge of the 800px box */
+}
+
+.action {
+    box-sizing: border-box;
+    display: flex;
+    background-color: #3882f6;
+    color: #f9faf8;
+    justify-content: space-around;
+    margin: 100px 150px;
+    padding: 4em 2em;    
+    border-radius: 10px;
+}
+
+.action-text {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.footer {
+    display: flex;
+    height: 72px;
+    justify-content: center;
+    align-items: center;
+}
